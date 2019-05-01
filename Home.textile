@@ -4,7 +4,7 @@ h3. Scripts
 |\3=. Event |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Unity.png" width="25"> | [[On Unity Event]] | Invokes listeners on a specified Unity script event. |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_OnInput.png" width="25"> | [[On Input]] | Invokes listeners on an input event (Key/Button;Up/Down/Hold) |
-| <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Trigger.png" width="25"> | [[On Input]] | Invokes listeners on collider trigger events (Enter/Exit/Stay) |
+| <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Trigger.png" width="25"> | [[Trigger]] | Invokes listeners on collider trigger events (Enter/Exit/Stay) |
 |\3=. Control |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Wait.png" width="25"> | [[Wait]] | Waits a specified duration before invoking registered listeners. |
 
