@@ -1,6 +1,8 @@
 
 h3. Scripts
 
+|\3=. Event |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Unity.png" width="25"> | [[On Unity Event]] | Invokes listeners on a specified Unity script event. |
+|\3=. Control |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Wait.png" width="25"> | [[Wait]] | Waits a specified duration before invoking registered listeners. |
 
