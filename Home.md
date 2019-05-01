@@ -1,3 +1,4 @@
-Snippets
 
-TODO: Page for each script
+| Script |  |
+| ------------- | ------------- |
+| [[Wait]] | Waits a specified duration before invoking registered listeners. |
