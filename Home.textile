@@ -6,5 +6,6 @@ h3. Scripts
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_OnInput.png" width="25"> | [[On Input]] | Input events (key/button) |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Trigger.png" width="25"> | [[Trigger]] | Collider trigger events |
 |\3=. Control |
+| <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Fade.png" width="25"> | [[Fade]] | Timed interpolation |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Wait.png" width="25"> | [[Wait]] | Timed execution |
 
