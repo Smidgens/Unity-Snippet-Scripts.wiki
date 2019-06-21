@@ -10,4 +10,5 @@ _Note: Wiki is still in progress and some scripts are not listed. Meanwhile, see
 |\3=. Control |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Fade.png" width="25"> | [[Fade]] | Timed interpolation |
 | <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_Wait.png" width="25"> | [[Wait]] | Timed execution |
+| <img src="https://raw.githubusercontent.com/wiki/Smidgens/Unity-Snippet-Scripts/Images/Icons/Script_DontDestroyOnLoad.png" width="25"> | [[Don't Destroy On Load]] | Object persistence |
 
